@@ -10,6 +10,7 @@ library for their needs.
 | [Commons CLI](https://commons.apache.org/proper/commons-cli/) | Apache 2.0      | Builder    | Medium (8 months) | 5 | [artifact](https://mvnrepository.com/artifact/commons-cli/commons-cli) |
 | [JArgs](https://github.com/purcell/jargs)                     | BSD-3           | Builder    | Very low (5 years) | 5 | ? |
 | [JOptSimple](https://github.com/jopt-simple/jopt-simple)      | MIT             | Builder    | Medium (3 months)   | 8 | [artifact](https://mvnrepository.com/artifact/net.sf.jopt-simple/jopt-simple) |
+| [JewelCli](https://github.com/lexicalscope/jewelcli)          | Apache 2.0      | Annotation | Very low (3 years) | 6 | [artifact](https://mvnrepository.com/artifact/com.lexicalscope.jewelcli/jewelcli) |
 
 ### About the columns
 
