@@ -9,6 +9,7 @@ library for their needs.
 | [JCommander](https://github.com/cbeust/jcommander)            | Apache 2.0      | Annotation | High (20 days) | 7 | [artifact](https://mvnrepository.com/artifact/com.beust/jcommander) |
 | [Commons CLI](https://commons.apache.org/proper/commons-cli/) | Apache 2.0      | Builder    | Medium (8 months) | 5 | [artifact](https://mvnrepository.com/artifact/commons-cli/commons-cli) |
 | [JArgs](https://github.com/purcell/jargs)                     | BSD-3           | Builder    | Very low (5 years) | 5 | ? |
+| [JOptSimple](https://github.com/jopt-simple/jopt-simple)      | MIT             | Builder    | Medium (3 months)   | 8 | [artifact](https://mvnrepository.com/artifact/net.sf.jopt-simple/jopt-simple) |
 
 ### About the columns
 
